@@ -37,7 +37,7 @@ What we prefer, where a reasonable engineer or agent might choose differently. C
 - **Name the source of truth** in the project's `CLAUDE.md`. If content must come from a specific file, say which one.
 - **Say what you don't want.** "No modals for editing" works better than a general preference.
 - **Keep numbers verbatim.** AI-generated summaries and analysis must preserve every figure from the source.
-- **Follow an agreed plan in order,** setup steps included. If a step looks unnecessary, say so before skipping it.
+- **Follow an agreed plan in order,** setup steps included. Don't skip, reorder or drop a step on your own. If one looks unnecessary, say why and ask before skipping it.
 - **Look things up directly when you know where to look.** Save subagents for broad searches and independent work, and match the model to the difficulty of the task.
 
 ## Before adding something new
