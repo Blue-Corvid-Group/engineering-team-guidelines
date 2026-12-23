@@ -75,11 +75,21 @@ A lean suite that people trust beats a large suite people ignore.
 
 ---
 
+## How Much to Run
+
+- **Test what you changed, once.** Run the full suite once at the end, and again only if the code changes after that.
+- **Don't re-run passing tests or benchmark** unless someone asked for it.
+- **Check as much as you need to** for a risky change (migrations, payments, auth) or a bug that's hard to reproduce.
+
+This limits repeated runs. It doesn't lower the coverage expectations above.
+
+---
+
 ## Smoke Testing
 
 A **smoke test** is the fast, shallow "does it boot and do the main thing" check you run after a change, before deeper testing or before calling work done. It is not the full suite and not exhaustive edge-case testing, it's the minimum proof that you didn't break the obvious.
 
-Run a smoke test after any non-trivial change. The smoke test for a project answers: *does the app start, and does its primary golden path still work?*
+Run one smoke test when a non-trivial change is finished, not after every edit. The smoke test for a project answers: *does the app start, and does its primary golden path still work?*
 
 - **App boots.** Dev server starts, build succeeds, no startup crash, no console errors on load.
 - **Primary golden path works.** The one or two flows the app exists for. For an API: the main endpoints return expected shapes. For a UI: the core user action completes (load the page, do the main thing, see the result). For a CLI: the main command runs and produces output.
