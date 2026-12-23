@@ -7,9 +7,9 @@ This repo is a Claude Code **plugin** that bundles the `engineering-guidelines` 
 | File | What's in it | When it's read |
 |------|--------------|----------------|
 | [`skills/engineering-guidelines/SKILL.md`](skills/engineering-guidelines/SKILL.md) | Thin router. The only part always in context when the skill is active. | Skill entry point |
-| [`principles.md`](skills/engineering-guidelines/principles.md) | Durable engineering principles, separation of concerns, layered architecture, working with AI agents, security, decision frameworks, checklists. | Any real code work |
+| [`principles.md`](skills/engineering-guidelines/principles.md) | Our engineering preferences: simplicity, layering and data rules, UI and repo patterns, security, working with agents, checklists. | Any real code work |
 | [`stack.md`](skills/engineering-guidelines/stack.md) | Preferred languages and frontend/backend/data/AI/deployment tools, described as *roles* rather than fixed versions. Volatile by design. | Only when making a tech-stack or architecture decision (triggers a fresh landscape check) |
-| [`testing.md`](skills/engineering-guidelines/testing.md) | Testing philosophy, what to test vs. not, enforced coverage, periodic test review, smoke testing. | When writing/changing tests or finishing a feature |
+| [`testing.md`](skills/engineering-guidelines/testing.md) | Testing philosophy, what to test vs. not, enforced coverage, periodic test review, how much to run, smoke testing. | When writing/changing tests or finishing a feature |
 
 ---
 
