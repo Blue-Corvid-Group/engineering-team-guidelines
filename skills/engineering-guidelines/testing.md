@@ -78,7 +78,7 @@ A lean suite that people trust beats a large suite people ignore.
 ## How Much to Run
 
 - **Test what you changed, once.** Run the full suite once at the end, and again only if the code changes after that.
-- **Don't re-run passing tests, benchmark, or compare old and new behavior** unless someone asked for it.
+- **Don't re-run passing tests or benchmark** unless someone asked for it.
 - **Check as much as you need to** for a risky change (migrations, payments, auth) or a bug that's hard to reproduce.
 
 This limits repeated runs. It doesn't lower the coverage expectations above.
